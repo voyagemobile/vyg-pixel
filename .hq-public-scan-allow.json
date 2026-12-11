@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "entries": [
+    {
+      "path": "README.md",
+      "pattern": "service@vyg\\.ai",
+      "rule": "pii/email",
+      "reason": "Official public VYG support contact email listed under Ecosystem Links & Support"
+    },
+    {
+      "path": "tests/vyg-pixel.test.mjs",
+      "pattern": "service@vyg\\.ai",
+      "rule": "pii/email",
+      "reason": "Policy gate test asserting official public VYG support contact email is present in README.md"
+    },
+    {
+      "path": "README.md",
+      "pattern": "https://github\\.com/",
+      "rule": "ref/repo-or-pr",
+      "reason": "Canonical public GitHub URLs for VYG open-source repositories"
+    },
+    {
+      "path": "package.json",
+      "pattern": "\"url\": \"(?:git\\+)?https://github\\.com/",
+      "rule": "ref/repo-or-pr",
+      "reason": "Canonical repository and bugs URLs of this public package"
+    }
+  ]
+}
