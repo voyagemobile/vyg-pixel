@@ -257,6 +257,13 @@ Or install the validated 5-skill Claude Plugin from [`voyagemobile/vyg-mcp`](htt
 
 ---
 
+## Guides & Free Marketer Tools
+
+- **Ecommerce & Attribution Guides:** [SMS for Ecommerce](https://www.vyg.ai/sms-for-ecommerce) | [Email Marketing for Ecommerce](https://www.vyg.ai/email-marketing-for-ecommerce) | [Abandoned Cart Recovery](https://www.vyg.ai/abandoned-cart-recovery) | [6-Model Multi-Touch Attribution](https://www.vyg.ai/attribution)
+- **Free Tools, Templates & Open Pricing Index:** [Email & SMS ROI Calculator](https://www.vyg.ai/tools/email-and-sms-roi-calculator) | [SMS Marketing Templates](https://www.vyg.ai/templates/sms-marketing) | [Email Marketing Templates](https://www.vyg.ai/templates/email-marketing) | [2026 Email & SMS Pricing Index](https://www.vyg.ai/research/2026-email-and-sms-pricing-index)
+
+---
+
 ## Ecosystem Links & Support
 
 - **Standalone `@vyg/events` Server SDK (MIT, Dual ESM + CJS):** [https://github.com/voyagemobile/vyg-events](https://github.com/voyagemobile/vyg-events)
